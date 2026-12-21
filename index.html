@@ -108,7 +108,7 @@ h2{font-size:clamp(1.9rem,4.4vw,2.9rem);margin:16px 0 10px;max-width:20ch}
 .ba-layer strong{display:block;font-family:Sora,sans-serif;font-size:clamp(1.55rem,6vw,2rem);line-height:1.08;margin-top:8px;max-width:11ch}
 .ba-before strong{font-family:Manrope,sans-serif;font-weight:600;color:#5b5952}
 .ba-layer em{font-style:normal;font-weight:700;font-size:.9rem;opacity:.92}
-.ba-cta{align-self:flex-start;background:#fff;color:#3b1478;font-weight:800;font-size:.9rem;padding:10px 18px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.ba-cta{align-self:flex-start;background:#fff;color:#3b1478;font-weight:800;font-size:.85rem;padding:10px 16px;border-radius:999px;box-shadow:0 12px 28px rgba(0,0,0,.32);white-space:nowrap}
 .ba-line{position:absolute;top:0;bottom:0;left:var(--split,42%);width:3px;margin-left:-1.5px;background:#fff;z-index:3;box-shadow:0 0 0 1px rgba(26,16,51,.25);pointer-events:none}
 .ba-handle{position:absolute;top:50%;left:var(--split,42%);transform:translate(-50%,-50%);z-index:4;width:46px;height:46px;border-radius:50%;background:#fff;color:#3b1478;display:grid;place-items:center;font-weight:800;font-size:1.05rem;letter-spacing:-.1em;box-shadow:0 12px 30px rgba(26,16,51,.4);pointer-events:none}
 .ba-caption{padding:15px 18px 4px;font-size:.92rem;font-weight:600;color:#453a6b}
@@ -283,7 +283,7 @@ footer{padding:26px 0 calc(92px + max(env(safe-area-inset-bottom,0px),var(--bott
               <div class="ba-layer ba-after">
                 <span class="ba-tag">DEPOIS</span>
                 <div><small id="exAfterKicker">A SUA CLÍNICA</small><strong id="exAfterTitle">Confiança antes da primeira consulta.</strong></div>
-                <span class="ba-cta" id="exAfterCta">Marcar avaliação</span>
+                <span class="ba-cta" id="exAfterCta">Marque a sua avaliação</span>
               </div>
               <div class="ba-layer ba-before" aria-hidden="true">
                 <span class="ba-tag">ANTES</span>
@@ -508,12 +508,12 @@ footer{padding:26px 0 calc(92px + max(env(safe-area-inset-bottom,0px),var(--bott
   "use strict";
   /* Dynamic sector example: before/after slider + rotating sectors */
   var data=[
-    {sector:"CLÍNICAS",name:"Clínicas",kicker:"A SUA CLÍNICA",before:"Temos vagas esta semana.",after:"Confiança antes da primeira consulta.",cta:"Marcar avaliação",caption:"Credibilidade que gera marcações.",grad:"linear-gradient(150deg,#123a6d,#1d6fb8 55%,#37b6a5)"},
-    {sector:"BARBEIROS",name:"Barbeiros",kicker:"A SUA BARBEARIA",before:"Cortes disponíveis. Apareçam.",after:"O corte que enche a agenda.",cta:"Reservar horário",caption:"Agenda cheia começa no feed.",grad:"linear-gradient(150deg,#1a1033,#4a1470 55%,#c92f24)"},
-    {sector:"CABELEIREIROS",name:"Cabeleireiros",kicker:"O SEU SALÃO",before:"Promoções esta semana no salão.",after:"Transformações que vendem o próximo corte.",cta:"Marcar transformação",caption:"Transformações que vendem o próximo corte.",grad:"linear-gradient(150deg,#5b1140,#a11c68 55%,#ff7a59)"},
-    {sector:"ESTÉTICA",name:"Estética",kicker:"A SUA CLÍNICA DE ESTÉTICA",before:"Tratamentos disponíveis. Liguem.",after:"Resultados visíveis. Marca premium.",cta:"Pedir avaliação",caption:"Resultados visíveis, marca premium.",grad:"linear-gradient(150deg,#3b1478,#8b4dff 55%,#ff8a7d)"},
-    {sector:"CAFÉS",name:"Cafés",kicker:"O SEU CAFÉ",before:"Café e bolos hoje. Venham.",after:"O ritual que traz clientes todos os dias.",cta:"Ver o menu",caption:"O ritual diário, lembrado todos os dias.",grad:"linear-gradient(150deg,#3a1c07,#8a4b16 55%,#e08a2e)"},
-    {sector:"RESTAURANTES",name:"Restaurantes",kicker:"O SEU RESTAURANTE",before:"Menu do dia disponível.",after:"Pratos que despertam reserva.",cta:"Reservar mesa",caption:"Pratos que despertam reserva.",grad:"linear-gradient(150deg,#2c1660,#6c2bd9 55%,#ff5a4e)"}
+    {sector:"CLÍNICAS",name:"Clínicas",kicker:"A SUA CLÍNICA",before:"Temos vagas esta semana.",after:"Confiança antes da primeira consulta.",cta:"Marque a sua avaliação",caption:"Credibilidade que gera marcações.",grad:"linear-gradient(150deg,#123a6d,#1d6fb8 55%,#37b6a5)"},
+    {sector:"BARBEIROS",name:"Barbeiros",kicker:"A SUA BARBEARIA",before:"Cortes disponíveis. Apareçam.",after:"Corte certo. Cadeira cheia.",cta:"Reserve a sua cadeira",caption:"Precisão que enche a agenda.",grad:"linear-gradient(150deg,#1a1033,#4a1470 55%,#c92f24)"},
+    {sector:"CABELEIREIROS",name:"Cabeleireiros",kicker:"O SEU SALÃO",before:"Promoções esta semana no salão.",after:"Cor, brilho e um novo olhar.",cta:"Agende a sua transformação",caption:"Antes e depois que vendem o próximo serviço.",grad:"linear-gradient(150deg,#5b1140,#a11c68 55%,#ff7a59)"},
+    {sector:"ESTÉTICA",name:"Estética",kicker:"A SUA CLÍNICA DE ESTÉTICA",before:"Tratamentos disponíveis. Liguem.",after:"Resultados que se veem ao espelho.",cta:"Reserve o seu momento",caption:"Cuidado premium, procura constante.",grad:"linear-gradient(150deg,#3b1478,#8b4dff 55%,#ff8a7d)"},
+    {sector:"CAFÉS",name:"Cafés",kicker:"O SEU CAFÉ",before:"Café e bolos hoje. Venham.",after:"O café que chama todos os dias.",cta:"Passe por cá hoje",caption:"O ritual diário que cria clientes fiéis.",grad:"linear-gradient(150deg,#3a1c07,#8a4b16 55%,#e08a2e)"},
+    {sector:"RESTAURANTES",name:"Restaurantes",kicker:"O SEU RESTAURANTE",before:"Menu do dia disponível.",after:"Sabor que enche a sala.",cta:"Reserve a sua mesa",caption:"Pratos que transformam vontade em reserva.",grad:"linear-gradient(150deg,#2c1660,#6c2bd9 55%,#ff5a4e)"}
   ];
   var stage=document.getElementById("baStage"),range=document.getElementById("baRange");
   if(!stage||!range)return;
